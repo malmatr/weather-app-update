@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a class="active" href="#">Home</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Weather</a></li>
+          <li style="float: right"><a href="#">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page">
+      <!-- Current Weather -->
+      <section class="weather">
+        <article class="article">
+          <h1 id="city">Weather Summary of Salt Lake City</h1>
+
+          <div id="stats">
+            <p class="temp-data">
+              Temperature: <span id="current-temp"></span>°F
+            </p>
+            <p class="temp-data">
+              Feels Like: <span id="current-windChill"></span>°F
+            </p>
+            <p class="temp-data">Humidity: <span id="current-humid"></span>%</p>
+            <p class="temp-data">
+              Wind Speed: <span id="current-windSpeed"></span> mph
+            </p>
+            <p class="temp-data">Conditions: <span id="current-desc"></span></p>
+          </div>
+
+          <div class="weatherIcon">
+            <img id="weather-icon" src="" alt="Weather icon" />
+          </div>
+        </article>
+      </section>
+
+      <!-- 5 Day Forecast -->
+      <section class="five-day">
+        <h2 id="forecastTitle">5 Day Weather Forecast</h2>
+
+        <article class="article-five-day">
+          <p>Day 1</p>
+          <p class="degrees"></p>
+        </article>
+
+        <article class="article-five-day">
+          <p>Day 2</p>
+          <p class="degrees"></p>
+        </article>
+
+        <article class="article-five-day">
+          <p>Day 3</p>
+          <p class="degrees"></p>
+        </article>
+
+        <article class="article-five-day">
+          <p>Day 4</p>
+          <p class="degrees"></p>
+        </article>
+
+        <article class="article-five-day">
+          <p>Day 5</p>
+          <p class="degrees"></p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Weather App Project</p>
+    </footer>
+
+    <script src="weather-header.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

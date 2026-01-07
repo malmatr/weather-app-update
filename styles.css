@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+header {
+  background-color: #1e90ff;
+}
+
+nav ul {
+  list-style: none;
+  overflow: hidden;
+}
+
+nav li {
+  float: left;
+}
+
+nav li a {
+  display: block;
+  padding: 14px 16px;
+  text-decoration: none;
+  color: white;
+}
+
+nav li a:hover,
+nav li a.active {
+  background-color: #0b5ed7;
+}
+
+.page {
+  padding: 20px;
+}
+
+.weather {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+#stats {
+  margin-top: 15px;
+}
+
+.temp-data {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.weatherIcon img {
+  width: 100px;
+}
+
+.five-day {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+#forecastTitle {
+  grid-column: span 5;
+  margin-bottom: 10px;
+}
+
+.article-five-day {
+  text-align: center;
+  background-color: #e6f0ff;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.degrees {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #1e90ff;
+  color: white;
+  margin-top: 20px;
+}
